@@ -4,6 +4,11 @@ A set of introductory C exercises focused on loops, conditionals, and character 
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Loops and conditionals for character and number output.
+- Nested loops for generating number combinations.
+
 ## Build and run
 
 These exercises provide functions you can call from a small C test program. For example, declare and call `my_print_alpha()` from your own `main`.
